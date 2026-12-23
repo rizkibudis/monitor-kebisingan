@@ -1,8 +1,5 @@
 # monitor-kebisingan
 
-<p align="center">
-  <img src="banner.svg" alt="Animasi batang level suara" width="600">
-</p>
 
 <p align="center"><b>Ssst... ruangan ini punya telinga! 🤫</b></p>
 
